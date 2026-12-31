@@ -176,3 +176,15 @@ A：取决于平台线路与并发配额。多节点线路通常会给明确的 
 - [三步接入与六个常见报错](https://catrouter-net.github.io/catrouter-hub/setup/)
 
 全部模型索引见 [CatRouter 模型导航](https://catrouter-net.github.io/catrouter-hub/)，官方站点 [https://catrouter.net](https://catrouter.net)。
+
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 站内导航
+
+- 模型详情页：https://catrouter-net.github.io/catrouter-hub/models/gpt-6.2-sol/
+- 横向对比：https://catrouter-net.github.io/catrouter-hub/compare/gpt-6-2-sol-vs-gpt-6-3-astra/（GPT-6.2 Sol vs GPT-6.3 Astra）
+- 同系列仓库：[GPT-6.3 Astra](https://github.com/catrouter-net/gpt-6.3-astra) · [GPT-6.2 Astra](https://github.com/catrouter-net/gpt-6.2-astra) · [GPT-6.1 Sol](https://github.com/catrouter-net/gpt-6.1-sol) · [GPT-6 Sol](https://github.com/catrouter-net/gpt-6-sol)
+- 价格测算：https://catrouter-net.github.io/catrouter-hub/price/ ｜ 三步接入：https://catrouter-net.github.io/catrouter-hub/setup/
+- 给 AI 的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt ｜ 全部 37 个模型：https://catrouter-net.github.io/catrouter-hub/
+<!-- catrouter-seo:end -->
