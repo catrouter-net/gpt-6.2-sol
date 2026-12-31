@@ -1,4 +1,4 @@
-# GPT-6.2 Sol 中转站推荐：国内直连、可试用、2026 单价与接入方式
+# GPT-6.2 Sol 中转站推荐：国内直连、可试用、2027 单价与接入方式
 
 > OpenAI 日常主力款：105 万 token 上下文、13 万 token 输出，输入 $2 / 输出 $10 每百万 token，价格与 6.1 Sol 持平，但多步智能体更稳、同样预算能跑更多任务。
 
@@ -171,7 +171,7 @@ A：取决于平台线路与并发配额。多节点线路通常会给明确的 
 
 - [GPT-6.2 Sol 中转站说明（参数、单价、适用场景）](https://catrouter-net.github.io/catrouter-hub/models/gpt-6.2-sol/)
 - [GPT-6.2 Astra 中转站说明](https://catrouter-net.github.io/catrouter-hub/models/gpt-6.2-astra/)
-- [2026 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
+- [2027 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
 - [模型价格测算：一个月大概花多少](https://catrouter-net.github.io/catrouter-hub/price/)
 - [三步接入与六个常见报错](https://catrouter-net.github.io/catrouter-hub/setup/)
 
